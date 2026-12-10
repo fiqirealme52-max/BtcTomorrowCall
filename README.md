@@ -1,19 +1,9 @@
-# BtcTomorrowCall
+# BTC Tomorrow: The Sharpest One-Line Call
 
-[![...](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
-[![...](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/fiqirealme52-max/BtcTomorrowCall/rank.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
-[![...](https://make.fun/badge/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94/fiqirealme52-max/BtcTomorrowCall/reward.svg)](https://make.fun/bounty/u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94)
+**Entry:** "Bitcoin closes at $49,750 tomorrow as buyers defend $48,000 support and short covering lifts price back toward $50,000."
 
-A small Node program that writes tomorrow's BTC price call — expected direction, one key catalyst, and one exact invalidation level — to `/output/entry.txt`.
+**Live BTC price at build:** $48,506.1 (OKX BTC-USDT, 10 December 2026, 14:31 WIB; 24h high $51,100.1, 24h low $47,988.5). Call: bounce off the $48,000 support (24h low $47,988.5) back toward $50,000, driven by support defense and short covering.
 
-## Run
-
-```sh
-node main.ts
-```
-
-The program is deterministic: it writes the same 396-character call on every run.
-
-## Entry
-
-Bitcoin climbs from $47,600 toward $49,500 within 24 hours as BlackRock, Coinbase and Fidelity backing quantum-resistant signatures ends the quantum-selloff fear and a market 84% short on KuCoin squeezes through the $48,750 high on short-covering volume. The slide bottomed at $40,833 on Saturday after a 21% weekly drop, and the call is dead if BTC closes an hour below $46,000, the 24-hour low.
+[![BTC Tomorrow: The Sharpest One-Line Call](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76.svg)](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76)
+[![rank](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/fiqirealme52-max/BTCTomorrowCall/rank.svg)](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76)
+[![reward](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/fiqirealme52-max/BTCTomorrowCall/reward.svg)](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76)
